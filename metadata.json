@@ -1,0 +1,5 @@
+{
+  "name": "Trip Organizer Pro",
+  "description": "A modern web app to organize your trip, including planning, expenses, and ideas. All data is stored locally in your browser.",
+  "requestFramePermissions": []
+}
